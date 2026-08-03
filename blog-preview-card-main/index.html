@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Blog preview card</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Figtree';
+    }
+
+    body{
+      height: 100dvh;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background-color: hsl(47, 88%, 63%);
+    }
+
+    .container{
+      width: 380px;
+      height: 500px;
+      background-color: hsl(0, 0%, 100%);
+      border: 1px solid black;
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: start;
+      padding: 20px;
+      gap: 20px;
+      box-shadow: 20px 5px 0px black;
+    }
+    
+    .image-subtext{
+      margin-left: 10px;
+    }
+    .image{
+      width: 95%;
+      height: 200px;
+      border-radius: 20px;
+      padding: 0px;
+      align-self: center;
+    }
+
+    .learning{
+      width: 100px;
+      background-color: hsl(47, 88%, 63%);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 5px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .image-subtext p{
+      padding-top: 10px;
+
+    }
+
+    .content{
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-left: 10px;
+    }
+
+    .description{
+      color: hsl(228, 12%, 48%);
+      font-size: 1rem;
+    }
+
+    .author{
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      padding-top: 10px;
+    }
+
+    .profile{
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+    }
+
+    .author p{
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    footer{
+      position: absolute;
+      bottom: 10px;
+    }
+
+    @media (max-width: 375px) {
+      .container{
+        width: 90%;
+        height: auto;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <section class="container">
+    <img src="assets/images/illustration-article.svg" alt="illustration" class="image">
+    <div class="image-subtext">
+      <h3 class="learning">Learning</h3>
+      <p>Published 21 Dec 2023</p>
+    </div>
+    <div class="content">
+      <h2>HTML & CSS foundations</h2>
+      <p class="description">These languages are the backbone of every website, defining structure, content, and presentation.</p>
+      <div class="author">
+        <img src="assets/images/image-avatar.webp" alt="Michelle Avatar" class="profile">
+        <p>Greg Hooper</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </footer>
+  
+</body>
+</html>
